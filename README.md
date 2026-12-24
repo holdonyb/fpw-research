@@ -22,19 +22,24 @@ construction produces two different obstacles whose total fields agree
 throughout the common exterior. Their scattered fields and complex far fields
 therefore agree exactly.
 
-## The three construction projects
+## The three construction projects and the manuscript repository
 
 | Project | Dimension and geometry | Main result | Formal entry |
 | --- | --- | --- | --- |
 | [fpw-two-walls](https://github.com/holdonyb/fpw-two-walls) | Plane, $n=2$ | A finite common array of passive disks and two nested central Jordan domains | [FPW.counterexamples](https://github.com/holdonyb/fpw-two-walls/blob/main/lean/FPW/Counterexample.lean) |
 | [fpw-rotating-walls](https://github.com/holdonyb/fpw-rotating-walls) | Every fixed $n\ge3$ | A rotated two-wall apparatus with components of type $B^2\times S^{n-2}$ | [Rotating.all_dimensions](https://github.com/holdonyb/fpw-rotating-walls/blob/main/bridge/AllDimensions.lean) |
 | [fpw-two-components](https://github.com/holdonyb/fpw-two-components) | Every fixed $n\ge2$ | Exactly two ball-topology components in each obstacle, with a common distant component | [DiskPair.all_dimensions](https://github.com/holdonyb/fpw-two-components/blob/main/Disk/AllDimensions.lean) |
+| [fpw-identifiability-synthesis](https://github.com/holdonyb/fpw-identifiability-synthesis) | Research manuscripts | Fixed-target almost-sure identifiability and passive local wavefield synthesis | No dedicated Lean project |
 
 The projects are complementary. The planar project is the original finite
 disk-array construction. The rotating project transfers that apparatus to
 higher dimensions and keeps a fixed positive number of common components. The
 ball-topology project gives a separate construction starting in dimension two
 and makes the two-component count explicit.
+
+The manuscript repository records two later analytic research drafts. Their
+current claims have no dedicated Lean formalization. The formalized projects
+above should not be treated as automatic verification of those drafts.
 
 ## Read by dimension
 
@@ -103,6 +108,7 @@ modules, 3 review modules, and audited endpoint declarations.
 - [Ball-topology paper in Chinese and English](https://github.com/holdonyb/fpw-two-components/tree/main/docs)
 - [Planar research notes on candidate counts and one-sided tests](https://github.com/holdonyb/fpw-two-walls/blob/main/docs/notes.en.md)
 - [Planar paper at arXiv:2612.35174](https://arxiv.org/abs/2612.35174)
+- [Fixed-target identifiability and passive synthesis manuscripts](https://github.com/holdonyb/fpw-identifiability-synthesis)
 
 ## Repository policy
 
