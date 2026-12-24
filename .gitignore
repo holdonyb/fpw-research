@@ -1,0 +1,6 @@
+local/
+.venv/
+GOAL.json
+PROJECT_STATUS.md
+__pycache__/
+results.json
