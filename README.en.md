@@ -14,11 +14,11 @@ The source repositories remain independent:
 - [fpw-two-components](https://github.com/holdonyb/fpw-two-components) is the
   two-component ball-topology construction for every fixed dimension n≥2.
 - [fpw-fixed-target-identifiability](https://github.com/holdonyb/fpw-fixed-target-identifiability)
-  collects the fixed-target identifiability manuscript. It has no dedicated
-  Lean formalization yet.
+  collects the fixed-target identifiability manuscript and its dedicated Lean 4
+  interface formalization. See [FPW.Tests](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/FPW/Tests.lean).
 - [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis)
-  collects the passive local wavefield synthesis manuscript. It has no
-  dedicated Lean formalization yet.
+  collects the passive local wavefield synthesis manuscript and its dedicated Lean 4
+  interface formalization. See [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean) and [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean).
 
 Use [README.md](README.md) for the complete English map and
 [README.zh.md](README.zh.md) for the complete Chinese map.

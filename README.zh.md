@@ -23,12 +23,12 @@ $$
 | [fpw-two-walls](https://github.com/holdonyb/fpw-two-walls) | 平面，$n=2$ | 一组有限公共被动圆盘和两个嵌套中心 Jordan 域 | [FPW.counterexamples](https://github.com/holdonyb/fpw-two-walls/blob/main/lean/FPW/Counterexample.lean) |
 | [fpw-rotating-walls](https://github.com/holdonyb/fpw-rotating-walls) | 任意固定 $n\ge3$ | 旋转双壁装置，分量为 $B^2\times S^{n-2}$ 型 | [Rotating.all_dimensions](https://github.com/holdonyb/fpw-rotating-walls/blob/main/bridge/AllDimensions.lean) |
 | [fpw-two-components](https://github.com/holdonyb/fpw-two-components) | 任意固定 $n\ge2$ | 每组恰好两个球拓扑分量，共用一个远处分量 | [DiskPair.all_dimensions](https://github.com/holdonyb/fpw-two-components/blob/main/Disk/AllDimensions.lean) |
-| [fpw-fixed-target-identifiability](https://github.com/holdonyb/fpw-fixed-target-identifiability) | 研究稿 | 固定目标几乎必然可辨识性 | 暂无独立 Lean 工程 |
-| [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis) | 研究稿 | 被动局部波场合成 | 暂无独立 Lean 工程 |
+| [fpw-fixed-target-identifiability](https://github.com/holdonyb/fpw-fixed-target-identifiability) | 研究稿 | 固定目标几乎必然可辨识性 | [FPW.Tests](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/FPW/Tests.lean) · [verify.ps1](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/verify.ps1) |
+| [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis) | 研究稿 | 被动局部波场合成 | [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean) · [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean) · [verify.ps1](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/verify.ps1) |
 
 三条路线互相补充。二维项目是最初的有限微盘阵列构造。旋转项目把这套装置延拓到高维，并保留固定的正数个公共分量。球拓扑项目从二维开始给出另一条构造，并明确每组的分量数为两个。
 
-两份研究稿仓库分别收录后续解析研究稿。它们目前没有独立 Lean 形式化。上面的形式化项目也不自动覆盖这两篇研究稿的主结论。
+两份研究稿仓库分别收录后续解析研究稿，并各自维护独立的 Lean 4 接口形式化。固定目标仓库覆盖测度、几乎处处唯一性和有限噪声歧义上界。被动合成仓库覆盖局部 jet、Herglotz 接口和被动实现的合成。两套接口都把 Helmholtz PDE、解析延拓和散射分析作为外部依赖，没有把它们自动宣称为已证明。
 
 ## 按维数查找
 

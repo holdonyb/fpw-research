@@ -29,8 +29,8 @@ therefore agree exactly.
 | [fpw-two-walls](https://github.com/holdonyb/fpw-two-walls) | Plane, $n=2$ | A finite common array of passive disks and two nested central Jordan domains | [FPW.counterexamples](https://github.com/holdonyb/fpw-two-walls/blob/main/lean/FPW/Counterexample.lean) |
 | [fpw-rotating-walls](https://github.com/holdonyb/fpw-rotating-walls) | Every fixed $n\ge3$ | A rotated two-wall apparatus with components of type $B^2\times S^{n-2}$ | [Rotating.all_dimensions](https://github.com/holdonyb/fpw-rotating-walls/blob/main/bridge/AllDimensions.lean) |
 | [fpw-two-components](https://github.com/holdonyb/fpw-two-components) | Every fixed $n\ge2$ | Exactly two ball-topology components in each obstacle, with a common distant component | [DiskPair.all_dimensions](https://github.com/holdonyb/fpw-two-components/blob/main/Disk/AllDimensions.lean) |
-| [fpw-fixed-target-identifiability](https://github.com/holdonyb/fpw-fixed-target-identifiability) | Research manuscript | Fixed-target almost-sure identifiability | No dedicated Lean project |
-| [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis) | Research manuscript | Passive local wavefield synthesis | No dedicated Lean project |
+| [fpw-fixed-target-identifiability](https://github.com/holdonyb/fpw-fixed-target-identifiability) | Research manuscript | Fixed-target almost-sure identifiability | [FPW.Tests](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/FPW/Tests.lean) · [verify.ps1](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/verify.ps1) |
+| [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis) | Research manuscript | Passive local wavefield synthesis | [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean) · [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean) · [verify.ps1](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/verify.ps1) |
 
 The projects are complementary. The planar project is the original finite
 disk-array construction. The rotating project transfers that apparatus to
@@ -38,9 +38,7 @@ higher dimensions and keeps a fixed positive number of common components. The
 ball-topology project gives a separate construction starting in dimension two
 and makes the two-component count explicit.
 
-The two manuscript repositories record later analytic research drafts. Their
-current claims have no dedicated Lean formalization. The formalized projects
-above should not be treated as automatic verification of those drafts.
+The two manuscript repositories record later analytic research drafts and now have dedicated Lean 4 interface formalizations. The fixed-target project exposes measure-theoretic almost-sure and finite-noise lemmas. The passive project exposes local jet, Herglotz, and passive-realization composition lemmas. Their Lean interfaces do not formalize the external Helmholtz PDE and analytic dependencies.
 
 ## Read by dimension
 
