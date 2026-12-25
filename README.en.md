@@ -15,10 +15,10 @@ The source repositories remain independent:
   two-component ball-topology construction for every fixed dimension n≥2.
 - [fpw-fixed-target-identifiability](https://github.com/holdonyb/fpw-fixed-target-identifiability)
   collects the fixed-target identifiability manuscript and its dedicated Lean 4
-  interface formalization. See [FPW.Tests](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/FPW/Tests.lean).
+  interface formalization. See [FPW.Tests](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/FPW/Tests.lean) and the [main-theorem audit](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/MAIN_THEOREM_AUDIT.md).
 - [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis)
   collects the passive local wavefield synthesis manuscript and its dedicated Lean 4
-  interface formalization. See [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean) and [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean).
+  interface formalization. See [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean), [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean), and the [unconditional boundary](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/UNCONDITIONAL_BOUNDARY.md).
 
 Use [README.md](README.md) for the complete English map and
 [README.zh.md](README.zh.md) for the complete Chinese map.
