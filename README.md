@@ -38,7 +38,7 @@ higher dimensions and keeps a fixed positive number of common components. The
 ball-topology project gives a separate construction starting in dimension two
 and makes the two-component count explicit.
 
-The two manuscript repositories record later analytic research drafts and now have dedicated Lean 4 formalization layers. The fixed-target project exposes measure-theoretic almost-sure and finite-noise lemmas together with the countable-library Hausdorff bridge. The passive project exposes explicit Helmholtz target conditions, Runge-to-jet composition, an external Dirichlet scattering interface, and a Rellich-certified uniqueness layer. Their Lean interfaces still keep the external PDE existence, density, and analytic continuation proofs as explicit inputs.
+The two manuscript repositories record later analytic research drafts and now have dedicated Lean 4 formalization layers. The fixed-target project exposes measure-theoretic almost-sure and finite-noise lemmas together with the countable-library Hausdorff bridge. The passive project exposes explicit Helmholtz target conditions, proved plane-wave Helmholtz identities, Runge-to-jet composition, an external Dirichlet scattering interface with a unit incident direction, and a Rellich-certified uniqueness layer. Their Lean interfaces still keep the external PDE existence, density, and analytic continuation proofs as explicit inputs.
 
 ## Read by dimension
 
