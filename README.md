@@ -38,7 +38,9 @@ higher dimensions and keeps a fixed positive number of common components. The
 ball-topology project gives a separate construction starting in dimension two
 and makes the two-component count explicit.
 
-The two manuscript repositories record later analytic research drafts and now have dedicated Lean 4 formalization layers. The fixed-target project exposes measure-theoretic almost-sure and finite-noise lemmas together with the countable-library Hausdorff bridge. The passive project exposes explicit Helmholtz target conditions, proved plane-wave Helmholtz identities, Runge-to-jet composition, an external Dirichlet scattering interface with a unit incident direction, and a Rellich-certified uniqueness layer. Their Lean interfaces still keep the external PDE existence, density, and analytic continuation proofs as explicit inputs.
+The fixed-target project derives almost-sure identifiability and Hausdorff dimension statements for a countable library under pairwise hypotheses. It also gives finite-noise bounds. The dimension-zero claim for the uncountable physical class remains open.
+
+The passive project proves the plane-wave Helmholtz identities. Its revised exterior model requires a unit direction, a continuous exterior trace and derivatives compatible with the total field. A nonempty finite configuration cannot have identically zero scattering in the exterior. The earlier interface was insufficient to verify physical synthesis. The composition theorem remains conditional on analytic assumptions including Runge approximation and passive realization.
 
 ## Read by dimension
 
@@ -48,8 +50,8 @@ The two manuscript repositories record later analytic research drafts and now ha
 | $n=3$ | [Rotated $B^2\times S^1$-type components](https://github.com/holdonyb/fpw-rotating-walls/blob/main/docs/paper.en.md) · [Exactly two ball-topology components](https://github.com/holdonyb/fpw-two-components/blob/main/docs/paper.en.md) |
 | General fixed $n\ge3$ | [Rotating-wall route](https://github.com/holdonyb/fpw-rotating-walls/blob/main/docs/paper.en.md) · [Ball-topology route](https://github.com/holdonyb/fpw-two-components/blob/main/docs/paper.en.md) |
 
-The rotating route can first fix a positive number of shared components and
-then choose the dimension and illumination. The ball-topology route has one
+There exists a single positive integer $m$ such that for every $n\ge3$,
+positive wavenumber and unit incident direction, the rotating construction gives a pair with exactly $m$ shared components. The theorem does not allow an arbitrary prescribed $m$. The ball-topology route has one
 shared component and exactly two components in each obstacle. In both routes,
 the pair may depend on the prescribed wavenumber and direction.
 
