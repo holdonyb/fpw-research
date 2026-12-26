@@ -17,8 +17,7 @@ The source repositories remain independent:
   collects the fixed-target identifiability manuscript and its dedicated Lean 4
   interface formalization. Its dimension theorem concerns countable libraries under pairwise hypotheses. See [FPW.Tests](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/FPW/Tests.lean) and the [main-theorem audit](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/MAIN_THEOREM_AUDIT.md).
 - [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis)
-  collects the passive local wavefield synthesis manuscript and its dedicated Lean 4
-  interface formalization. The composition theorem assumes analytic approximation and physical realization. See [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean), [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean), and the [unconditional boundary](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/UNCONDITIONAL_BOUNDARY.md).
+  proves [local synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive/Synthesis.lean) in Lean 4 for every dimension $n\ge2$ and every finite derivative order, including the discrete Runge and passive realization theorems. The compact target set must have connected complement. See [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean), [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean), and the [unconditional boundary](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/UNCONDITIONAL_BOUNDARY.md).
 
 Use [README.md](README.md) for the complete English map and
 [README.zh.md](README.zh.md) for the complete Chinese map.

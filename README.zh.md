@@ -24,13 +24,13 @@ $$
 | [fpw-rotating-walls](https://github.com/holdonyb/fpw-rotating-walls) | 任意固定 $n\ge3$ | 旋转双壁装置，分量为 $B^2\times S^{n-2}$ 型 | [Rotating.all_dimensions](https://github.com/holdonyb/fpw-rotating-walls/blob/main/bridge/AllDimensions.lean) |
 | [fpw-two-components](https://github.com/holdonyb/fpw-two-components) | 任意固定 $n\ge2$ | 每组恰好两个球拓扑分量，共用一个远处分量 | [DiskPair.all_dimensions](https://github.com/holdonyb/fpw-two-components/blob/main/Disk/AllDimensions.lean) |
 | [fpw-fixed-target-identifiability](https://github.com/holdonyb/fpw-fixed-target-identifiability) | 研究稿 | 固定目标几乎必然可辨识性 | [FPW.Tests](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/FPW/Tests.lean) · [主定理审计](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/MAIN_THEOREM_AUDIT.md) · [verify.ps1](https://github.com/holdonyb/fpw-fixed-target-identifiability/blob/main/verify.ps1) |
-| [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis) | 研究稿 | 被动局部波场合成 | [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean) · [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean) · [无条件边界](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/UNCONDITIONAL_BOUNDARY.md) · [verify.ps1](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/verify.ps1) |
+| [fpw-passive-wavefield-synthesis](https://github.com/holdonyb/fpw-passive-wavefield-synthesis) | 每个固定维数 $n\ge2$ | 任意有限阶被动局部波场合成 | [合成总定理](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive/Synthesis.lean) · [Passive](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Passive.lean) · [Audit](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/Audit.lean) · [无条件边界](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/UNCONDITIONAL_BOUNDARY.md) · [verify.ps1](https://github.com/holdonyb/fpw-passive-wavefield-synthesis/blob/main/verify.ps1) |
 
 三条路线互相补充。二维项目是最初的有限微盘阵列构造。旋转项目把这套装置延拓到高维，并保留固定的正数个公共分量。球拓扑项目从二维开始给出另一条构造，并明确每组的分量数为两个。
 
 两份研究稿仓库分别收录后续解析研究稿，并各自维护独立的 Lean 4 形式化层。固定目标仓库在给定逐对假设下处理可数候选库的几乎处处唯一性和 Hausdorff 维数结论，另有有限噪声歧义上界。不可数物理类的零维主张仍待证明。
 
-被动合成仓库证明了平面波 Helmholtz 恒等式。修订后的外部散射模型要求单位入射方向、外侧连续零迹和与总场相容的导数。非空有限配置的外域散射场不能恒为零。原形式化不足以验证物理合成。现有合成结论仍以 Runge 逼近和被动实现等解析假设为前提。
+被动合成仓库已经用 Lean 4 证明离散 Runge 逼近、被动实现和局部合成。固定正波数和单位入射方向，在补集连通的非空紧集上，同一组有限个两两不交的声软闭球可同时逼近局部 Helmholtz 解及其指定阶数以内的全部坐标导数。球阵保持任意给定的正净空，总场在球面上满足外侧连续零迹。构造允许分层以及层间半径不同。
 
 ## 按维数查找
 
